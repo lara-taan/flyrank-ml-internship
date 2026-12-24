@@ -1,1 +1,1 @@
-PASTE-YOUR-DEPLOYED-PAPER-URL-HERE
+https://lara-taan.github.io/flyrank-ml-internship/
