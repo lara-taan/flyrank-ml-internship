@@ -1,0 +1,57 @@
+{
+  "rule": "late_click_share <= 0.35, ranked by missing clicks",
+  "march_to_april": {
+    "pages": 16253,
+    "random": 0.53,
+    "lists": [
+      {
+        "list": "Most clicks",
+        "precision@10": 0.6,
+        "precision@50": 0.46,
+        "typical clicks per page": 707.5,
+        "clients in top 50": 9
+      },
+      {
+        "list": "Lowest late click share (last notebook)",
+        "precision@10": 0.8,
+        "precision@50": 0.78,
+        "typical clicks per page": 13.0,
+        "clients in top 50": 12
+      },
+      {
+        "list": "My rule",
+        "precision@10": 0.7,
+        "precision@50": 0.82,
+        "typical clicks per page": 170.5,
+        "clients in top 50": 9
+      }
+    ]
+  },
+  "april_to_may": {
+    "pages": 15246,
+    "random": 0.427,
+    "lists": [
+      {
+        "list": "Most clicks",
+        "precision@10": 0.4,
+        "precision@50": 0.36,
+        "typical clicks per page": 750.0,
+        "clients in top 50": 8
+      },
+      {
+        "list": "Lowest late click share (last notebook)",
+        "precision@10": 1.0,
+        "precision@50": 0.98,
+        "typical clicks per page": 14.5,
+        "clients in top 50": 11
+      },
+      {
+        "list": "My rule",
+        "precision@10": 1.0,
+        "precision@50": 0.8,
+        "typical clicks per page": 107.0,
+        "clients in top 50": 9
+      }
+    ]
+  }
+}
