@@ -1,0 +1,312 @@
+{
+  "model": "random forest, 12 clues, 300 trees, min 20 pages per leaf, seed 42",
+  "split": "trained on earlier months and other clients (5 client groups)",
+  "practice_auc": [
+    {
+      "index": 0,
+      "method": "Random forest",
+      "clues": "12 clues",
+      "January": 0.597,
+      "February": 0.617,
+      "average": 0.607
+    },
+    {
+      "index": 1,
+      "method": "Gradient boosting",
+      "clues": "12 clues",
+      "January": 0.591,
+      "February": 0.619,
+      "average": 0.605
+    },
+    {
+      "index": 2,
+      "method": "Logistic regression",
+      "clues": "12 clues",
+      "January": 0.598,
+      "February": 0.573,
+      "average": 0.585
+    },
+    {
+      "index": 3,
+      "method": "Logistic regression",
+      "clues": "5 clues",
+      "January": 0.559,
+      "February": 0.531,
+      "average": 0.545
+    },
+    {
+      "index": 4,
+      "method": "Gradient boosting",
+      "clues": "5 clues",
+      "January": 0.558,
+      "February": 0.532,
+      "average": 0.545
+    },
+    {
+      "index": 5,
+      "method": "Small decision tree",
+      "clues": "12 clues",
+      "January": 0.504,
+      "February": 0.585,
+      "average": 0.545
+    },
+    {
+      "index": 6,
+      "method": "Random forest",
+      "clues": "5 clues",
+      "January": 0.55,
+      "February": 0.531,
+      "average": 0.54
+    },
+    {
+      "index": 7,
+      "method": "Small decision tree",
+      "clues": "5 clues",
+      "January": 0.533,
+      "February": 0.546,
+      "average": 0.539
+    }
+  ],
+  "march_to_april": [
+    {
+      "list": "Random pick",
+      "precision@50": 0.53,
+      "precision@500": 0.53,
+      "AUC": 0.5,
+      "typical clicks (top 50)": null,
+      "clients (top 50)": null
+    },
+    {
+      "list": "Week 4 rule (my baseline)",
+      "precision@50": 0.82,
+      "precision@500": 0.76,
+      "AUC": 0.567,
+      "typical clicks (top 50)": 170.5,
+      "clients (top 50)": 9.0
+    },
+    {
+      "list": "Lowest late click share",
+      "precision@50": 0.78,
+      "precision@500": 0.79,
+      "AUC": 0.595,
+      "typical clicks (top 50)": 13.0,
+      "clients (top 50)": 12.0
+    },
+    {
+      "list": "Most clicks",
+      "precision@50": 0.46,
+      "precision@500": 0.342,
+      "AUC": 0.441,
+      "typical clicks (top 50)": 707.5,
+      "clients (top 50)": 9.0
+    },
+    {
+      "list": "MY MODEL: random forest",
+      "precision@50": 0.76,
+      "precision@500": 0.768,
+      "AUC": 0.619,
+      "typical clicks (top 50)": 30.0,
+      "clients (top 50)": 8.0
+    },
+    {
+      "list": "(not chosen) Logistic regression",
+      "precision@50": 0.72,
+      "precision@500": 0.662,
+      "AUC": 0.575,
+      "typical clicks (top 50)": 48.0,
+      "clients (top 50)": 9.0
+    },
+    {
+      "list": "(not chosen) Small decision tree",
+      "precision@50": 0.92,
+      "precision@500": 0.688,
+      "AUC": 0.583,
+      "typical clicks (top 50)": 19.0,
+      "clients (top 50)": 4.0
+    },
+    {
+      "list": "(not chosen) Gradient boosting",
+      "precision@50": 0.78,
+      "precision@500": 0.766,
+      "AUC": 0.625,
+      "typical clicks (top 50)": 32.5,
+      "clients (top 50)": 8.0
+    }
+  ],
+  "april_to_may": [
+    {
+      "list": "Random pick",
+      "precision@50": 0.427,
+      "precision@500": 0.427,
+      "AUC": 0.5,
+      "typical clicks (top 50)": null,
+      "clients (top 50)": null
+    },
+    {
+      "list": "Week 4 rule (my baseline)",
+      "precision@50": 0.8,
+      "precision@500": 0.71,
+      "AUC": 0.545,
+      "typical clicks (top 50)": 107.0,
+      "clients (top 50)": 9.0
+    },
+    {
+      "list": "Lowest late click share",
+      "precision@50": 0.98,
+      "precision@500": 0.736,
+      "AUC": 0.576,
+      "typical clicks (top 50)": 14.5,
+      "clients (top 50)": 11.0
+    },
+    {
+      "list": "Most clicks",
+      "precision@50": 0.36,
+      "precision@500": 0.376,
+      "AUC": 0.466,
+      "typical clicks (top 50)": 750.0,
+      "clients (top 50)": 8.0
+    },
+    {
+      "list": "MY MODEL: random forest",
+      "precision@50": 0.98,
+      "precision@500": 0.764,
+      "AUC": 0.604,
+      "typical clicks (top 50)": 23.5,
+      "clients (top 50)": 6.0
+    },
+    {
+      "list": "(not chosen) Logistic regression",
+      "precision@50": 0.86,
+      "precision@500": 0.696,
+      "AUC": 0.584,
+      "typical clicks (top 50)": 35.0,
+      "clients (top 50)": 9.0
+    },
+    {
+      "list": "(not chosen) Small decision tree",
+      "precision@50": 0.88,
+      "precision@500": 0.744,
+      "AUC": 0.573,
+      "typical clicks (top 50)": 15.0,
+      "clients (top 50)": 7.0
+    },
+    {
+      "list": "(not chosen) Gradient boosting",
+      "precision@50": 0.94,
+      "precision@500": 0.692,
+      "AUC": 0.592,
+      "typical clicks (top 50)": 27.0,
+      "clients (top 50)": 8.0
+    }
+  ],
+  "bigger_pages_only": {
+    "March to April": [
+      {
+        "list": "Random pick",
+        "precision@50": 0.437,
+        "precision@500": 0.437,
+        "AUC": 0.5,
+        "typical clicks (top 50)": null,
+        "clients (top 50)": null
+      },
+      {
+        "list": "Week 4 rule (my baseline)",
+        "precision@50": 0.82,
+        "precision@500": 0.61,
+        "AUC": 0.563,
+        "typical clicks (top 50)": 170.5,
+        "clients (top 50)": 9.0
+      },
+      {
+        "list": "Lowest late click share",
+        "precision@50": 0.9,
+        "precision@500": 0.668,
+        "AUC": 0.62,
+        "typical clicks (top 50)": 79.0,
+        "clients (top 50)": 10.0
+      },
+      {
+        "list": "Most clicks",
+        "precision@50": 0.46,
+        "precision@500": 0.342,
+        "AUC": 0.447,
+        "typical clicks (top 50)": 707.5,
+        "clients (top 50)": 9.0
+      },
+      {
+        "list": "MY MODEL: random forest",
+        "precision@50": 0.94,
+        "precision@500": 0.67,
+        "AUC": 0.638,
+        "typical clicks (top 50)": 95.0,
+        "clients (top 50)": 8.0
+      }
+    ],
+    "April to May": [
+      {
+        "list": "Random pick",
+        "precision@50": 0.378,
+        "precision@500": 0.378,
+        "AUC": 0.5,
+        "typical clicks (top 50)": null,
+        "clients (top 50)": null
+      },
+      {
+        "list": "Week 4 rule (my baseline)",
+        "precision@50": 0.8,
+        "precision@500": 0.462,
+        "AUC": 0.534,
+        "typical clicks (top 50)": 109.0,
+        "clients (top 50)": 9.0
+      },
+      {
+        "list": "Lowest late click share",
+        "precision@50": 0.88,
+        "precision@500": 0.572,
+        "AUC": 0.585,
+        "typical clicks (top 50)": 77.5,
+        "clients (top 50)": 9.0
+      },
+      {
+        "list": "Most clicks",
+        "precision@50": 0.36,
+        "precision@500": 0.376,
+        "AUC": 0.48,
+        "typical clicks (top 50)": 750.0,
+        "clients (top 50)": 8.0
+      },
+      {
+        "list": "MY MODEL: random forest",
+        "precision@50": 0.86,
+        "precision@500": 0.604,
+        "AUC": 0.63,
+        "typical clicks (top 50)": 82.5,
+        "clients (top 50)": 9.0
+      }
+    ]
+  },
+  "model_minus_rule_at_50_points": {
+    "March to April": [
+      -26.0,
+      20.0
+    ],
+    "April to May": [
+      -4.0,
+      32.0
+    ]
+  },
+  "permutation_importance": {
+    "late_view_share": 0.0388,
+    "last_week_share": 0.0358,
+    "vs_last_month": 0.031,
+    "age_days": 0.02,
+    "late_click_share": 0.0118,
+    "best_day_share": 0.0065,
+    "position_change": 0.0007,
+    "log_impressions": 0.0006,
+    "days_with_clicks": 0.0001,
+    "log_clicks": -0.0008,
+    "avg_position": -0.0015,
+    "click_rate": -0.0028
+  }
+}
