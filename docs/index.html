@@ -110,16 +110,23 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 
 <section id="abstract">
 <h2>Abstract</h2>
-<p>An editor with thousands of web pages can only review about 50 a month, so I asked which way of choosing those pages stays reliable from one month to the next. I used the FlyRank internship dataset, with 78.8 million daily rows of pseudonymized Google Search data, and made a new list at the end of each month from December 2025 to May 2026. I compared a simple rule with two simpler lists and a random forest model, tested the model only on later months and on clients it had never seen, and wrote my plan for the final test before I opened its answers. In six months, 80% to 98% of the rule's top 50 pages were still down a month later, against 29% to 65% for a random pick, and the model did not beat the rule in the final test. The list is decision support for a human review: it finds pages that have already faded, and it does not show that refreshing them brings the clicks back.</p>
+<p>FlyRank looks after content for many websites, and pages that once did well in Google can quietly lose their clicks, so I asked which way of choosing 50 pages a month for a human review stays reliable from one month to the next. I used the FlyRank internship dataset, with 78.8 million daily rows of pseudonymized Google Search data, and made a new list at the end of each month from December 2025 to May 2026. I compared a simple rule with two simpler lists and a random forest model, tested the model only on later months and on clients it had never seen, and wrote my plan for the final test before I opened its answers. In six months, 80% to 98% of the rule's top 50 pages were still down a month later, against 29% to 65% for a random pick, and the model did not beat the rule in the final test. For a content team like FlyRank's, this means a rule that anyone can read is a good starting point for the monthly review list, but it only finds pages that have already faded, and it does not show that refreshing them brings the clicks back.</p>
 </section>
 
 <section id="problem">
-<h2>1. The problem: 50 reviews, thousands of pages</h2>
-<p>Imagine you look after a website with 3,000 articles. This month, 400 of them get fewer clicks from Google than before. You have time to review 50. Which ones do you open?</p>
-<p>Some of those 400 pages just had a quiet week and will recover by themselves. Others have really faded. If you pick badly, you spend your month on pages that were fine.</p>
-<p>There are many ways to make the list, and one can look great in April and be useless in May. So I didn't ask which list wins once. I asked:</p>
+<h2>1. The problem: thousands of pages, 50 reviews</h2>
+<p>FlyRank writes and publishes content for its clients' websites, then follows how it does in Google Search. A page can do well for months and then quietly fade: Google shows it less, or fewer people click. Many teams notice too late.</p>
+<p>So the everyday question is simple: <b>out of thousands of pages, which ones should a person look at first?</b></p>
+<p>Imagine 400 of 3,000 articles got fewer clicks this month, and there is time to review 50. Some of the 400 just had a quiet week and will recover by themselves. Others have really faded. If you pick badly, you spend the month on pages that were fine.</p>
+<p>There are many ways to make that list, and one can look great in April and be useless in May. So I didn't ask which list wins once. I asked:</p>
 <p class="def"><b>Which way of choosing pages to review stays reliable from one month to the next?</b></p>
-<p>The list only decides what a person looks at first. The person decides what to do with each page.</p>
+<h3>What my results mean for this problem</h3>
+<ul>
+<li><b>Start with the simple rule.</b> It held up in all six months, and an editor can see why each page is on the list. My model did not beat it in the final test.</li>
+<li><b>Look at where the pages come from.</b> A list can score 98% and still take 49 of its 50 pages from one client. That doesn't help a team that looks after many websites.</li>
+<li><b>Check before rewriting.</b> Some pages need a technical check, some a better title, and some nothing at all.</li>
+</ul>
+<p>The list only decides what a person looks at first. The person decides what to do with each page. I did not test FlyRank's own tools or scores, and 50 reviews a month is my own assumption.</p>
 </section>
 
 <section id="data">
