@@ -1,0 +1,209 @@
+{
+  "model": "Week 5 random forest, unchanged (12 clues, 300 trees, min 20 pages per leaf, seed 42)",
+  "splits": {
+    "April": {
+      "Random pick (base rate)": {
+        "precision@50": 0.53,
+        "precision@500": 0.53,
+        "AUC": 0.5
+      },
+      "BEFORE: random split": {
+        "precision@50": 0.88,
+        "precision@500": 0.888,
+        "AUC": 0.708
+      },
+      "Other clients only": {
+        "precision@50": 0.78,
+        "precision@500": 0.826,
+        "AUC": 0.618
+      },
+      "Earlier months only": {
+        "precision@50": 0.8,
+        "precision@500": 0.836,
+        "AUC": 0.634
+      },
+      "AFTER: earlier months AND other clients": {
+        "precision@50": 0.76,
+        "precision@500": 0.768,
+        "AUC": 0.619
+      },
+      "Week 4 rule (no training)": {
+        "precision@50": 0.82,
+        "precision@500": 0.76,
+        "AUC": 0.567
+      },
+      "Lowest late click share (no training)": {
+        "precision@50": 0.78,
+        "precision@500": 0.79,
+        "AUC": 0.595
+      }
+    },
+    "May": {
+      "Random pick (base rate)": {
+        "precision@50": 0.427,
+        "precision@500": 0.427,
+        "AUC": 0.5
+      },
+      "BEFORE: random split": {
+        "precision@50": 1.0,
+        "precision@500": 0.802,
+        "AUC": 0.669
+      },
+      "Other clients only": {
+        "precision@50": 0.96,
+        "precision@500": 0.734,
+        "AUC": 0.606
+      },
+      "Earlier months only": {
+        "precision@50": 0.94,
+        "precision@500": 0.774,
+        "AUC": 0.623
+      },
+      "AFTER: earlier months AND other clients": {
+        "precision@50": 0.98,
+        "precision@500": 0.764,
+        "AUC": 0.604
+      },
+      "Week 4 rule (no training)": {
+        "precision@50": 0.8,
+        "precision@500": 0.71,
+        "AUC": 0.545
+      },
+      "Lowest late click share (no training)": {
+        "precision@50": 0.98,
+        "precision@500": 0.736,
+        "AUC": 0.576
+      }
+    }
+  },
+  "random_minus_honest_auc_range": {
+    "April": [
+      0.025,
+      0.148
+    ],
+    "May": [
+      0.026,
+      0.108
+    ]
+  },
+  "inside_clients": {
+    "April | My model": {
+      "clients": 11,
+      "typical AUC inside a client": 0.647,
+      "clients above 0.50": 11
+    },
+    "April | Lowest late click share": {
+      "clients": 11,
+      "typical AUC inside a client": 0.602,
+      "clients above 0.50": 11
+    },
+    "April | Week 4 rule": {
+      "clients": 11,
+      "typical AUC inside a client": 0.581,
+      "clients above 0.50": 11
+    },
+    "May | My model": {
+      "clients": 14,
+      "typical AUC inside a client": 0.61,
+      "clients above 0.50": 14
+    },
+    "May | Lowest late click share": {
+      "clients": 14,
+      "typical AUC inside a client": 0.584,
+      "clients above 0.50": 13
+    },
+    "May | Week 4 rule": {
+      "clients": 14,
+      "typical AUC inside a client": 0.538,
+      "clients above 0.50": 13
+    }
+  },
+  "top50_client_lean": {
+    "April | My model": {
+      "places held by the biggest client": 21,
+      "precision@50": 0.76,
+      "precision@50 without that client": 0.68
+    },
+    "April | Lowest late click share": {
+      "places held by the biggest client": 11,
+      "precision@50": 0.78,
+      "precision@50 without that client": 0.72
+    },
+    "April | Week 4 rule": {
+      "places held by the biggest client": 14,
+      "precision@50": 0.82,
+      "precision@50 without that client": 0.72
+    },
+    "May | My model": {
+      "places held by the biggest client": 34,
+      "precision@50": 0.98,
+      "precision@50 without that client": 0.9
+    },
+    "May | Lowest late click share": {
+      "places held by the biggest client": 21,
+      "precision@50": 0.98,
+      "precision@50 without that client": 0.94
+    },
+    "May | Week 4 rule": {
+      "places held by the biggest client": 13,
+      "precision@50": 0.8,
+      "precision@50 without that client": 0.78
+    }
+  },
+  "leak_test_april": {
+    "My 12 clues": {
+      "precision@50": 0.76,
+      "precision@500": 0.768,
+      "AUC": 0.619
+    },
+    "Without age_days": {
+      "precision@50": 0.74,
+      "precision@500": 0.772,
+      "AUC": 0.605
+    },
+    "Without the 3 late clues": {
+      "precision@50": 0.64,
+      "precision@500": 0.674,
+      "AUC": 0.56
+    },
+    "With a planted leak (next month's clicks)": {
+      "precision@50": 1.0,
+      "precision@500": 1.0,
+      "AUC": 0.982
+    }
+  },
+  "already_down": {
+    "all pages: already down": {
+      "April": 0.296,
+      "May": 0.193
+    },
+    "my top 50: already down": {
+      "April": 1.0,
+      "May": 1.0
+    },
+    "my top 50: no late clicks at all": {
+      "April": 0.46,
+      "May": 0.3
+    },
+    "my top 50: fell even further": {
+      "April": 0.42,
+      "May": 0.36
+    },
+    "not down yet: base rate": {
+      "April": 0.478,
+      "May": 0.395
+    },
+    "not down yet: precision@50": {
+      "April": 0.6,
+      "May": 0.62
+    },
+    "not down yet: AUC": {
+      "April": 0.59,
+      "May": 0.577
+    },
+    "falling further: AUC": {
+      "April": 0.516,
+      "May": 0.499
+    }
+  }
+}
