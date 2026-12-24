@@ -1,0 +1,375 @@
+{
+  "ranking": "late_click_share <= 0.35, ranked by missing clicks (frozen baseline rule, no model)",
+  "list_month": "2026-05",
+  "past_months_checked": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04"
+  ],
+  "june_2026_opened": false,
+  "pages_in_list_month": 18735,
+  "fading_pages": 3259,
+  "pages_on_the_list": 254,
+  "page_types_in_list_month": {
+    "Whole site fading": {
+      "action": "check_site_first",
+      "pages": 17,
+      "missing clicks": 754
+    },
+    "Nearly gone": {
+      "action": "check_page_works",
+      "pages": 20,
+      "missing clicks": 667
+    },
+    "One-day spike": {
+      "action": "wait_and_watch",
+      "pages": 17,
+      "missing clicks": 548
+    },
+    "Losing its place": {
+      "action": "review_for_refresh",
+      "pages": 62,
+      "missing clicks": 1013
+    },
+    "Shown less": {
+      "action": "check_demand_first",
+      "pages": 82,
+      "missing clicks": 2054
+    },
+    "Shown but not clicked": {
+      "action": "review_title_and_snippet",
+      "pages": 56,
+      "missing clicks": 985
+    },
+    "Small fade": {
+      "action": "no_action_now",
+      "pages": 3005,
+      "missing clicks": 14130
+    },
+    "Strong and steady": {
+      "action": "leave_alone",
+      "pages": 1183,
+      "missing clicks": 0
+    },
+    "Everything else": {
+      "action": "no_action_now",
+      "pages": 14293,
+      "missing clicks": 0
+    }
+  },
+  "top50_still_down": {
+    "2025-12": {
+      "random pick": 0.313,
+      "my top 50": 0.92,
+      "top 50 without its biggest client": 0.96,
+      "places held by the biggest client": 27
+    },
+    "2026-01": {
+      "random pick": 0.286,
+      "my top 50": 0.82,
+      "top 50 without its biggest client": 0.72,
+      "places held by the biggest client": 16
+    },
+    "2026-02": {
+      "random pick": 0.422,
+      "my top 50": 0.82,
+      "top 50 without its biggest client": 0.76,
+      "places held by the biggest client": 31
+    },
+    "2026-03": {
+      "random pick": 0.53,
+      "my top 50": 0.82,
+      "top 50 without its biggest client": 0.72,
+      "places held by the biggest client": 14
+    },
+    "2026-04": {
+      "random pick": 0.427,
+      "my top 50": 0.8,
+      "top 50 without its biggest client": 0.78,
+      "places held by the biggest client": 13
+    }
+  },
+  "clicks_after_fading_early_is_100": {
+    "Whole site fading": {
+      "pages": 355.0,
+      "clients": 4.0,
+      "early in the month": 100.0,
+      "last 15 days": 19.947,
+      "next month": 28.979,
+      "still down (% of pages)": 73.803
+    },
+    "Nearly gone": {
+      "pages": 48.0,
+      "clients": 8.0,
+      "early in the month": 100.0,
+      "last 15 days": 2.284,
+      "next month": 5.293,
+      "still down (% of pages)": 93.75
+    },
+    "One-day spike": {
+      "pages": 63.0,
+      "clients": 10.0,
+      "early in the month": 100.0,
+      "last 15 days": 15.5,
+      "next month": 15.963,
+      "still down (% of pages)": 93.651
+    },
+    "Losing its place": {
+      "pages": 110.0,
+      "clients": 12.0,
+      "early in the month": 100.0,
+      "last 15 days": 24.935,
+      "next month": 27.982,
+      "still down (% of pages)": 81.818
+    },
+    "Shown less": {
+      "pages": 363.0,
+      "clients": 18.0,
+      "early in the month": 100.0,
+      "last 15 days": 36.162,
+      "next month": 36.829,
+      "still down (% of pages)": 76.309
+    },
+    "Shown but not clicked": {
+      "pages": 232.0,
+      "clients": 13.0,
+      "early in the month": 100.0,
+      "last 15 days": 43.122,
+      "next month": 52.419,
+      "still down (% of pages)": 59.483
+    },
+    "All listed pages": {
+      "pages": 1171.0,
+      "clients": 21.0,
+      "early in the month": 100.0,
+      "last 15 days": 29.497,
+      "next month": 34.371,
+      "still down (% of pages)": 74.381
+    }
+  },
+  "clicks_after_fading_by_month": {
+    "2025-12": {
+      "pages": 400.0,
+      "clients": 10.0,
+      "early in the month": 100.0,
+      "last 15 days": 21.741,
+      "next month": 30.266,
+      "still down (% of pages)": 72.25
+    },
+    "2026-01": {
+      "pages": 113.0,
+      "clients": 6.0,
+      "early in the month": 100.0,
+      "last 15 days": 36.386,
+      "next month": 39.203,
+      "still down (% of pages)": 67.257
+    },
+    "2026-02": {
+      "pages": 122.0,
+      "clients": 8.0,
+      "early in the month": 100.0,
+      "last 15 days": 28.03,
+      "next month": 26.225,
+      "still down (% of pages)": 78.689
+    },
+    "2026-03": {
+      "pages": 367.0,
+      "clients": 15.0,
+      "early in the month": 100.0,
+      "last 15 days": 36.146,
+      "next month": 40.313,
+      "still down (% of pages)": 75.477
+    },
+    "2026-04": {
+      "pages": 169.0,
+      "clients": 14.0,
+      "early in the month": 100.0,
+      "last 15 days": 29.269,
+      "next month": 34.819,
+      "still down (% of pages)": 78.698
+    }
+  },
+  "still_down_by_age_pct": {
+    "0-30 days": {
+      "2025-12": 0,
+      "2026-01": 15,
+      "2026-02": 27,
+      "2026-03": 38,
+      "2026-04": 31,
+      "pages (all months)": 915
+    },
+    "31-90": {
+      "2025-12": 38,
+      "2026-01": 26,
+      "2026-02": 33,
+      "2026-03": 49,
+      "2026-04": 42,
+      "pages (all months)": 12703
+    },
+    "91-180": {
+      "2025-12": 24,
+      "2026-01": 30,
+      "2026-02": 44,
+      "2026-03": 54,
+      "2026-04": 48,
+      "pages (all months)": 15904
+    },
+    "181-365": {
+      "2025-12": 41,
+      "2026-01": 28,
+      "2026-02": 45,
+      "2026-03": 58,
+      "2026-04": 43,
+      "pages (all months)": 24975
+    },
+    "over 365": {
+      "2025-12": 27,
+      "2026-01": 36,
+      "2026-02": 41,
+      "2026-03": 48,
+      "2026-04": 37,
+      "pages (all months)": 5084
+    }
+  },
+  "whole_site_cases": {
+    "Case 1": {
+      "month": "December",
+      "pages of this client": 1418,
+      "fading (%)": 57,
+      "still down next month (%)": 28
+    },
+    "Case 2": {
+      "month": "December",
+      "pages of this client": 35,
+      "fading (%)": 51,
+      "still down next month (%)": 97
+    },
+    "Case 3": {
+      "month": "December",
+      "pages of this client": 561,
+      "fading (%)": 89,
+      "still down next month (%)": 99
+    },
+    "Case 4": {
+      "month": "March",
+      "pages of this client": 73,
+      "fading (%)": 48,
+      "still down next month (%)": 36
+    },
+    "Case 5": {
+      "month": "March",
+      "pages of this client": 22,
+      "fading (%)": 50,
+      "still down next month (%)": 27
+    }
+  },
+  "review_cost_minutes_are_my_guess": {
+    "check_site_first": 0,
+    "check_page_works": 10,
+    "wait_and_watch": 5,
+    "review_title_and_snippet": 20,
+    "check_demand_first": 30,
+    "review_for_refresh": 45,
+    "one site check": 60
+  },
+  "review_cost": {
+    "1 to 10": {
+      "pages": 10,
+      "review hours": 3.4,
+      "missing clicks": 1443,
+      "missing clicks per hour": 422,
+      "still down in past months (%)": 90
+    },
+    "11 to 50": {
+      "pages": 40,
+      "review hours": 11.8,
+      "missing clicks": 1564,
+      "missing clicks per hour": 132,
+      "still down in past months (%)": 82
+    },
+    "51 to 100": {
+      "pages": 50,
+      "review hours": 23.0,
+      "missing clicks": 1047,
+      "missing clicks per hour": 46,
+      "still down in past months (%)": 78
+    },
+    "101 to 254": {
+      "pages": 154,
+      "review hours": 73.7,
+      "missing clicks": 1966,
+      "missing clicks per hour": 27,
+      "still down in past months (%)": 69
+    }
+  },
+  "share_of_missing_clicks_covered_pct": {
+    "10": 7.2,
+    "50": 14.9,
+    "100": 20.1,
+    "254": 29.9
+  },
+  "monitoring_limits": {
+    "page change": 40,
+    "fading": 30,
+    "client places": 20,
+    "lead": 15
+  },
+  "monitoring": {
+    "December": {
+      "pages": 7594,
+      "change in pages (%)": null,
+      "fading pages (%)": 28.3381617066,
+      "places of the biggest client in the top 50": 27,
+      "clients fading as a whole": 3,
+      "lead over random (points)": 60.7121411641,
+      "alarms": "one client, whole site"
+    },
+    "January": {
+      "pages": 9222,
+      "change in pages (%)": 21.4379773505,
+      "fading pages (%)": 12.8822381262,
+      "places of the biggest client in the top 50": 16,
+      "clients fading as a whole": 0,
+      "lead over random (points)": 53.3836477987,
+      "alarms": "none"
+    },
+    "February": {
+      "pages": 11266,
+      "change in pages (%)": 22.1643895034,
+      "fading pages (%)": 7.3317947808,
+      "places of the biggest client in the top 50": 31,
+      "clients fading as a whole": 0,
+      "lead over random (points)": 39.8377418782,
+      "alarms": "one client"
+    },
+    "March": {
+      "pages": 16253,
+      "change in pages (%)": 44.2659328954,
+      "fading pages (%)": 21.5898603335,
+      "places of the biggest client in the top 50": 14,
+      "clients fading as a whole": 2,
+      "lead over random (points)": 28.9882483234,
+      "alarms": "pages, whole site"
+    },
+    "April": {
+      "pages": 15246,
+      "change in pages (%)": -6.1957792408,
+      "fading pages (%)": 12.4622851896,
+      "places of the biggest client in the top 50": 13,
+      "clients fading as a whole": 0,
+      "lead over random (points)": 37.3330709694,
+      "alarms": "none"
+    },
+    "May": {
+      "pages": 18735,
+      "change in pages (%)": 22.8846910665,
+      "fading pages (%)": 17.395249533,
+      "places of the biggest client in the top 50": 10,
+      "clients fading as a whole": 1,
+      "lead over random (points)": null,
+      "alarms": "whole site"
+    }
+  }
+}
